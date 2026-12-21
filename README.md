@@ -1,6 +1,17 @@
+<div align="center">
+
 # 🔫 FPS 로우폴리
 
-브라우저에서 바로 실행되는 **로우폴리 3D 웨이브 FPS**. Three.js로 만들었고, 빌드된 `index.html` 하나만 열면 됩니다. (설치·인터넷 불필요)
+**브라우저에서 바로 실행되는 로우폴리 3D 웨이브 FPS.**
+빌드된 `index.html` 하나만 열면 됩니다. 설치도, 인터넷도, 외부 에셋도 필요 없습니다.
+
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![WebAudio](https://img.shields.io/badge/Sound-WebAudio%20synth-8A2BE2?style=flat-square)
+![Single file](https://img.shields.io/badge/build-single%20index.html-success?style=flat-square)
+![Built with Claude](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
+
+</div>
 
 | 메뉴 | 훈련소 |
 |---|---|
@@ -57,3 +68,9 @@ build-exe.js     → dist/FPS3D.exe  (launcher.js 를 Node 단일 실행 파일�
 ```
 
 맵은 `[x, y, 폭, 높이, 종류]` 목록으로 정의합니다. 종류 1~6은 풀 높이 벽, 7 상자, 8 바리케이드, 9 단상입니다.
+
+## 만들면서 알게 된 것
+
+- **결과물을 파일 하나로 만들면 '한번 해 보세요'까지의 거리가 0이 됩니다.** 설치 안내가 사라지니 피드백이 훨씬 빨리 돌아왔습니다.
+- **에셋 없이도 분위기는 만들어진다.** 기본 도형 조합과 맵마다 다른 조명·안개·재질만으로 스테이지 5개의 성격이 갈렸습니다.
+- **밸런스는 데이터로 분리해야 빨리 돈다.** 무기·적·맵을 `src/data.js` 한 곳에 모아 두니, 코드를 건드리지 않고 숫자만 바꿔 가며 손맛을 맞출 수 있었습니다.
