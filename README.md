@@ -11,6 +11,12 @@
 ![Single file](https://img.shields.io/badge/build-single%20index.html-success?style=flat-square)
 ![Built with Claude](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
+<br/>
+
+[![▶ 브라우저에서 바로 플레이](https://img.shields.io/badge/%E2%96%B6%20%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C%20%EB%B0%94%EB%A1%9C%20%ED%94%8C%EB%A0%88%EC%9D%B4-kangsungtae.github.io%2Ffps3d-FF5722?style=for-the-badge)](https://kangsungtae.github.io/fps3d/)
+
+<sub>PC 브라우저(Chrome·Edge) 권장 · 클릭하면 마우스가 고정됩니다 · ESC로 해제</sub>
+
 </div>
 
 | 메뉴 | 훈련소 |
