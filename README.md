@@ -2,13 +2,14 @@
 
 # 🔫 FPS 로우폴리
 
-**브라우저에서 바로 실행되는 로우폴리 3D 웨이브 FPS.**
-빌드된 `index.html` 하나만 열면 됩니다. 설치도, 인터넷도, 외부 에셋도 필요 없습니다.
+**게임 개발을 모르는 사람이 AI 팀과 어디까지 만들 수 있나, 직접 해 본 실험.**
+브라우저에서 바로 도는 로우폴리 3D 웨이브 FPS. 설치도, 외부 에셋도 없습니다.
 
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![WebAudio](https://img.shields.io/badge/Sound-WebAudio%20synth-8A2BE2?style=flat-square)
 ![Single file](https://img.shields.io/badge/build-single%20index.html-success?style=flat-square)
+![Orchestrator](https://img.shields.io/badge/experiment-AI%20team%20%C3%97%20non--gamedev-blueviolet?style=flat-square)
 ![Built with Claude](https://img.shields.io/badge/Built%20with-Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 <br/>
@@ -26,6 +27,21 @@
 | 보스 아레나 | 단상 위에서 (높이 1.9m) |
 |---|---|
 | ![boss](docs/03-boss.png) | ![highground](docs/04-highground.png) |
+
+## 왜 만들었나
+
+[claude-orchestrator](https://github.com/KangSungTae/claude-orchestrator)를 만들고 나서 궁금해진 게 있었다. 이 구조로 게임은 어느 수준까지 만들 수 있을까.
+
+나는 게임 개발을 해 본 적이 없다. 3D 엔진도, 충돌 처리도, 적 AI도 모른다. 그래서 일부러 FPS를 골랐다. 장르 기본기가 분명해서 "되는지 안 되는지"가 바로 보이기 때문이다.
+
+고민한 건 두 가지였다.
+
+- **FPS라면 당연히 있어야 하는 것**이 다 들어가는가. 무기별 반동과 재장전, 헤드샷, 엄폐, 앉기·엎드리기, 벽 오르기, 스코프.
+- **해 보면 재밌는가.** 기능 목록이 아니라 손맛이 나는지. 무기마다 쓰임새가 다르고, 적마다 대응이 달라야 하고, 스테이지가 넘어갈수록 긴장이 올라가야 한다.
+
+내 역할은 기획과 판단이었다. 어떤 게임을 만들지, 뭐가 재미없는지, 뭘 먼저 고칠지를 정했고 구현과 테스트는 AI 팀이 맡았다.
+
+**결과는 성공이라고 본다.** 무기 5종, 적 4종, 스테이지 5개, 보스전까지 있는 게임이 브라우저에서 돌아간다. 링크를 보내면 다른 사람이 바로 해 볼 수 있다.
 
 ## 실행
 
@@ -77,6 +93,7 @@ build-exe.js     → dist/FPS3D.exe  (launcher.js 를 Node 단일 실행 파일�
 
 ## 만들면서 알게 된 것
 
-- 링크 하나만 보내면 되게 하고 싶어서 `index.html` 한 파일로 빌드했다. 설치 설명을 안 써도 되니까 "이거 해봐" 한마디로 끝난다.
+- 엔진을 몰라도 됐다. 대신 "뭐가 어색한지"는 내가 말해야 했다. 총이 가볍다, 적이 너무 똑똑하다, 단상에 왜 못 올라가냐. 이런 피드백이 제일 많이 게임을 바꿨다.
+- 재미는 기능 개수보다 숫자에서 나왔다. 무기, 적, 맵 값을 `src/data.js`에 몰아 두고 코드는 안 건드린 채 숫자만 바꿔 가며 손맛을 맞췄다.
 - 외부 에셋을 하나도 안 썼다. 기본 도형에 조명, 안개, 벽 재질만 바꿨는데도 맵 다섯 개의 분위기가 생각보다 많이 갈렸다.
-- 무기, 적, 맵 숫자를 `src/data.js`에 몰아 뒀다. 손맛 맞출 때 코드는 안 건드리고 숫자만 바꾸면 돼서 편했다.
+- 링크 하나만 보내면 되게 하고 싶어서 `index.html` 한 파일로 빌드했다. 설치 설명을 안 써도 되니까 "이거 해봐" 한마디로 끝난다.
